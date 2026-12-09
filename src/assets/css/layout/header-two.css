@@ -1,0 +1,260 @@
+/* HeaderTwo Styles */
+
+.header-two {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: #e4b98f57;
+  z-index: 1000;
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.header-two.header-scrolled {
+  background: rgb(233, 198, 164);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.header-two .header-two-logo .logo {
+  height: 50px;
+}
+
+/* Navigation Links */
+.header-two .header-two-nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header-two-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 30px;
+}
+
+.header-two .header-two-nav a:hover {
+  color: #ff6600;
+}
+
+/* Icons and Get Offer Button */
+.header-two .header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.header-two .icon-btn {
+  background: none;
+  border: none;
+  font-size: 25px;
+  margin-right: 15px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.header-two .icon-btn:hover {
+  color: #ff6600;
+}
+
+.btn-get-offer {
+  background-color: #1229ac;
+  color: #fff;
+  padding: 10px 26px;
+  border-radius: 50px;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-get-offer:hover {
+  background-color: #e65c0000;
+  border: 1px solid #cb5100;
+  color: #000;
+}
+/* ================= Hamburger Button ================= */
+.hamburger {
+  width: 28px;
+  height: 20px;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background: #111;
+  border-radius: 4px;
+  transition: all 0.35s ease;
+}
+
+/* Animate to X */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ================= Overlay ================= */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+  z-index: 998;
+}
+
+.menu-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ================= Side Menu ================= */
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 300px;
+  height: 100vh;
+  background: #fff;
+  padding: 120px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  z-index: 999;
+  transition: right 0.4s cubic-bezier(0.77, 0, 0.18, 1);
+}
+
+.side-menu.open {
+  right: 0;
+}
+
+.side-menu a {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+  opacity: 0;
+  transform: translateX(20px);
+  animation: slideIn 0.4s forwards;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 1024px) {
+  .header-two-nav {
+    display: none;
+  }
+
+  .btn-get-offer {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+
+/* =============================== */
+/* DARK THEME – HEADER TWO */
+/* =============================== */
+
+/* Header background */
+body[data-theme="dark"] .header-two {
+  background: rgb(2, 6, 23);
+  backdrop-filter: blur(10px);
+  box-shadow: none;
+}
+
+/* Header after scroll */
+body[data-theme="dark"] .header-two.header-scrolled {
+  background: rgba(2, 6, 23, 0.9);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.8);
+}
+
+/* Navigation links */
+body[data-theme="dark"] .header-two-nav a {
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .header-two-nav a:hover {
+  color: #facc15;
+}
+
+/* Icons */
+body[data-theme="dark"] .header-two .icon-btn {
+  color: #cbd5f5;
+}
+
+body[data-theme="dark"] .header-two .icon-btn:hover {
+  color: #facc15;
+}
+
+/* Get Offer button */
+body[data-theme="dark"] .btn-get-offer {
+  background: linear-gradient(135deg, #facc15, #eab308);
+  color: #020617;
+  border: 1px solid transparent;
+}
+
+body[data-theme="dark"] .btn-get-offer:hover {
+  background: transparent;
+  border: 1px solid #facc15;
+  color: #facc15;
+}
+
+/* Hamburger */
+body[data-theme="dark"] .hamburger span {
+  background: #f8fafc;
+}
+
+/* =============================== */
+/* DARK THEME – MOBILE MENU / SIDE MENU */
+/* =============================== */
+
+body[data-theme="dark"] .menu-overlay {
+  background: rgba(2, 6, 23, 0.75);
+  backdrop-filter: blur(6px);
+}
+
+body[data-theme="dark"] .side-menu {
+  background: linear-gradient(180deg, #020617, #020617);
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.9);
+}
+
+body[data-theme="dark"] .side-menu a {
+  color: #e5e7eb;
+}
+
+body[data-theme="dark"] .side-menu a:hover {
+  color: #facc15;
+}

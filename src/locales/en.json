@@ -1,0 +1,1161 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "product": "Product",
+    "infrastructure": "Infrastructure",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "getOrder": "Get Order",
+    "back": "Back",
+
+    "livingHall": "Living Hall",
+    "kitchenLinen": "Kitchen Linen",
+    "bedLinen": "Bed Linen",
+    "bathLinen": "Bath Linen",
+
+    "sofaCloth": "Sofa Cloth",
+    "chairCloth": "Chair Cloth",
+    "doorMat": "Door Mat",
+    "curtains": "Curtains",
+    "cushionCovers": "Cushion Covers",
+    "tableCloth": "Table Cloth",
+    "carpetRug": "Carpet / Rug",
+
+    "kitchenTowels": "Kitchen Towels",
+    "napkins": "Napkins",
+    "dishTowels": "Dish Towels",
+    "aprons": "Aprons",
+    "ovenMitts": "Oven Mitts",
+    "kitchenRugs": "Kitchen Rugs",
+
+    "bedsheets": "Bedsheets",
+    "pillowCovers": "Pillow Covers",
+    "duvets": "Duvets",
+    "blankets": "Blankets",
+    "mosquitoNets": "Mosquito Nets",
+
+    "bathTowels": "Bath Towels",
+    "bathMats": "Bath Mats",
+    "bathrobes": "Bathrobes",
+    "showerCurtains": "Shower Curtains",
+    "beachTowels": "Beach Towels",
+    "beachBeds": "Beach Beds",
+
+    "search": "Search",
+    "openSearch": "Open search",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "openProductCategories": "Open product categories",
+    "mobileNavigation": "Mobile navigation menu",
+    "mobileProductCategories": "Mobile product categories",
+    "closeProductMenu": "Close product menu",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+
+  "hero": {
+    "slide1": {
+      "eyebrow": "SBT TEXTILES · SINCE 2016",
+      "title": "Welcome to SBT Textiles",
+      "text": "Premium fabric manufacturing, bulk supply, and global export."
+    },
+    "slide2": {
+      "eyebrow": "QUALITY · CRAFTSMANSHIP · INNOVATION",
+      "title": "Quality Fabrics in Bulk",
+      "text": "Cotton, linen, blends, and custom textiles at scale."
+    },
+    "slide3": {
+      "eyebrow": "CONNECTING TEXTILES TO THE WORLD",
+      "title": "Worldwide Textile Export",
+      "text": "Reliable sourcing, competitive pricing, and on-time delivery."
+    },
+    "discoverStory": "Discover Our Story",
+    "bottomInfo": "TEXTILE EXCELLENCE · GLOBAL REACH",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "goToSlide": "Go to slide"
+  },
+
+  "product": {
+    "eyebrow": "DISCOVER SBT TEXTILES",
+    "headingStart": "Our",
+    "headingHighlight": "Collection",
+    "description": "Thoughtfully crafted textiles that bring comfort, quality and character to every space.",
+
+    "bedLinen": {
+      "title": "BED LINEN",
+      "subtitle": "Comfort meets timeless elegance"
+    },
+    "kitchenLinen": {
+      "title": "KITCHEN LINEN",
+      "subtitle": "Everyday essentials, beautifully made"
+    },
+    "bathLinen": {
+      "title": "BATH LINEN",
+      "subtitle": "Softness in every detail"
+    },
+    "livingHall": {
+      "title": "LIVING HALL",
+      "subtitle": "Bring warmth into your spaces"
+    },
+
+    "bottomText": "QUALITY",
+    "craftsmanship": "CRAFTSMANSHIP",
+    "comfort": "COMFORT",
+    "exploreAll": "Explore All Collections"
+  },
+  "whyChoose": {
+    "imageAlt": "Why choose SBT Textiles",
+    "imageLabelTitle": "Designed for Excellence",
+    "imageLabelSubtitle": "Quality you can rely on",
+
+    "eyebrow": "THE DIFFERENCE",
+    "headingStart": "Why Choose",
+    "headingHighlight": "Us?",
+
+    "description": "At SBT Textiles, we combine quality craftsmanship, innovative designs and reliable manufacturing to deliver premium home furnishing textiles that meet the needs of our global customers.",
+
+    "features": [
+      "Extensive range of premium home furnishing textiles",
+      "Quality-focused manufacturing and careful craftsmanship",
+      "Custom designs and solutions to meet customer requirements",
+      "Reliable bulk production and timely delivery",
+      "Dedicated customer service and continuous product improvement"
+    ],
+
+    "bottomText": "Committed to quality, innovation and your success."
+  },
+  "testimonial": {
+    "eyebrow": "CLIENT EXPERIENCES",
+    "headingStart": "Words That",
+    "headingHighlight": "Inspire Us.",
+
+    "label": "TESTIMONIALS",
+    "trustedBy": "Trusted by",
+    "professionals": "Professionals",
+
+    "description": "Discover how our customers value SBT Textiles for premium-quality home furnishing products, thoughtful designs, reliable bulk supply and dedicated customer service.",
+
+    "ratingLabel": "What our customers say",
+
+    "previous": "Previous testimonial",
+    "next": "Next testimonial",
+    "chooseTestimonial": "Choose testimonial",
+    "showTestimonial": "Show testimonial",
+
+    "testimonials": [
+      {
+        "text": "Excellent fabric quality and beautiful designs. We are very happy with the products and professional service.",
+        "name": "Sarah L.",
+        "role": "Retail Customer"
+      },
+      {
+        "text": "Their attention to detail and consistent product quality make them a reliable textile manufacturing partner.",
+        "name": "Mark D.",
+        "role": "Wholesale Buyer"
+      },
+      {
+        "text": "A wonderful collection of home furnishing textiles with excellent finishing and attractive designs.",
+        "name": "Emily R.",
+        "role": "Home Furnishing Retailer"
+      },
+      {
+        "text": "Reliable bulk supply, competitive pricing and timely communication. A great business partner.",
+        "name": "Daniel K.",
+        "role": "International Buyer"
+      },
+      {
+        "text": "Great customer support, quality products and flexible solutions for our textile requirements.",
+        "name": "Priya S.",
+        "role": "Business Customer"
+      }
+    ]
+  },
+  "brand": {
+    "eyebrow": "THE ART OF TEXTILES",
+    "headingStart": "Woven Through",
+    "headingHighlight": "Quality.",
+    "description": "Inspired by craftsmanship. Connected by creativity. Built on trusted textile partnerships.",
+
+    "brands": [
+      "Cotton Weave",
+      "Silk Thread",
+      "Linen Craft",
+      "Denim Loom",
+      "Velvet Textiles",
+      "Wool & Warp",
+      "Rayon Studio"
+    ],
+
+    "bottomLeft": "CRAFTED WITH PURPOSE",
+    "bottomRight": "CONNECTED BY TRUST"
+  },
+  "getOffer": {
+    "eyebrow": "A SPECIAL WELCOME FROM SBT TEX",
+
+    "headingStart": "Your First Order,",
+    "headingHighlight": "More Value.",
+
+    "description": "Discover quality textile collections and enjoy an exclusive welcome offer on your first bulk order.",
+
+    "emailPlaceholder": "Enter your business email",
+    "claimOffer": "Claim Your Offer",
+
+    "emptyEmail": "Please enter your email",
+    "successMessage": "Thank you! Your offer request has been received.",
+
+    "note": "*Available for new customers on eligible first bulk orders.",
+
+    "discountSmallText": "ENJOY UP TO",
+    "discountNumber": "40",
+    "discountOff": "OFF",
+
+    "stamp": "FIRST ORDER",
+    "sideText": "MADE FOR YOUR BUSINESS"
+  },
+
+  "footer": {
+    "company": {
+      "description": "We specialize in high-quality home linen products designed to elevate everyday living with comfort, craftsmanship, and timeless style."
+    },
+    "contact": {
+      "address": "Address",
+      "addressValue": "SBT Tex, Kamarajapuram North, ThiruNagar 3rd Cross, Sengunthapuram PO, Karur, Tamil Nadu, India",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "headings": {
+      "products": "Our Products",
+      "company": "Company",
+      "customerCare": "Customer Care"
+    },
+    "links": {
+      "bedLinen": "Bed Linen",
+      "kitchenLinen": "Kitchen Linen",
+      "bathLinen": "Bath Linen",
+      "livingHall": "Living Hall",
+      "allProducts": "All Products",
+      "aboutUs": "About Us",
+      "infrastructure": "Infrastructure",
+      "certifications": "Certifications",
+      "contactUs": "Contact Us",
+      "joinUs": "Join Us",
+      "shippingReturn": "Shipping & Return",
+      "privacyPolicy": "Privacy Policy",
+      "termsConditions": "Terms & Conditions"
+    },
+    "newsletter": {
+      "label": "STAY CONNECTED",
+      "heading": "Get the latest from SBT TEX.",
+      "description": "Subscribe to receive updates about our latest collections, textile trends, and exclusive offers.",
+      "placeholder": "Your email address",
+      "emailLabel": "Email address",
+      "subscribe": "Subscribe",
+      "note": "We respect your privacy. Unsubscribe anytime.",
+      "emailRequired": "Please enter your email",
+      "success": "Thank you for subscribing!"
+    },
+    "bottom": {
+      "copyright": "SBT TEX. All rights reserved. Designed by",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    }
+  },
+
+  "about": {
+    "hero": {
+      "eyebrow": "ABOUT SBT TEX",
+      "headingLine1": "Creating Textiles.",
+      "headingLine2": "Crafting Excellence.",
+      "description": "Established in 2016, SBT TEX is a manufacturer and exporter of coordinated soft furnishings, floor coverings and home furnishing textiles. We combine professional craftsmanship, thoughtful design and quality-driven manufacturing to serve our customers.",
+      "discoverStory": "Discover Our Story",
+      "year": "2016",
+      "journey": "Our journey in textile manufacturing began.",
+      "imageAlt": "SBT TEX textile manufacturing",
+      "experience": "OUR EXPERIENCE",
+      "imageCaption": "Quality in Every Thread.",
+      "verticalText": "SBT TEX · TEXTILE EXCELLENCE"
+    },
+    "story": {
+      "label": "WHO WE ARE",
+      "heading": "A Passion for Textiles. A Commitment to Quality.",
+      "establishedYear": "2016",
+      "established": "ESTABLISHED",
+      "paragraph1": "SBT TEX was established in 2016. We are a professional manufacturer and exporter of coordinated lines of soft furnishings, floor coverings and other home furnishing textiles.",
+      "paragraph2": "Our entire team is driven by one prime motto: customer satisfaction. From commercial support and customer follow-up to professionally managed design and quality control, every team member contributes to delivering dependable products and service.",
+      "paragraph3": "Our trained design and quality control teams monitor merchandise at every stage, from raw material procurement to final shipment.",
+      "quote": "Customer satisfaction is the foundation of everything we create.",
+      "imageAlt": "SBT TEX company and textile manufacturing"
+    },
+    "manufacturing": {
+      "label": "OUR MANUFACTURING STRENGTH",
+      "heading": "From Fabric to Finished Products",
+      "description": "Combining skilled people, manufacturing expertise and attention to detail to meet customer requirements.",
+      "dyeing": {
+        "category": "IN-HOUSE FACILITY",
+        "title": "Our Dyeing Facility",
+        "description": "We have our own dyeing facility, managed by a trained and well-experienced team. Our facility helps us meet customer requirements while maintaining consistent production and quality standards.",
+        "imageAlt": "SBT TEX dyeing facility"
+      },
+      "expertise": {
+        "category": "DESIGN & DEVELOPMENT",
+        "title": "Our Expertise",
+        "description": "Our professionally trained design team works across different textile techniques, fabrics and finishes to develop products for both high-volume and exclusive high-end market segments.",
+        "imageAlt": "SBT TEX textile design and production"
+      }
+    },
+    "productRange": {
+      "label": "WHAT WE MANUFACTURE",
+      "heading": "Our Product Range",
+      "description": "A coordinated collection of cotton home furnishings, made-ups and lifestyle textile products.",
+      "products": [
+        "Table Linen",
+        "Kitchen Linen",
+        "Jute Bags",
+        "Coir Mats",
+        "Bed Linen",
+        "Window Curtains",
+        "Floor Coverings",
+        "Terry Towels",
+        "Bath Robes",
+        "Furnishing Fabrics",
+        "Cloth Bags",
+        "Wind Socks",
+        "Flags",
+        "Hammocks",
+        "Promotional Items"
+      ]
+    },
+    "techniques": {
+      "label": "OUR CRAFTSMANSHIP",
+      "heading": "Specialized Techniques",
+      "description": "We work with a variety of textile techniques to create distinctive designs, textures and finishes.",
+      "items": [
+        {
+          "title": "Woven",
+          "description": "Plain weaves, Dobby and Jacquard techniques."
+        },
+        {
+          "title": "Print",
+          "description": "Screen printing, Rotary printing and Transfer prints."
+        },
+        {
+          "title": "Embroidery",
+          "description": "Chain stitch, Applique, Hand embroidery and Patchwork."
+        }
+      ]
+    },
+    "materials": {
+      "label": "MATERIALS & FINISHES",
+      "heading": "Versatility in Every Fabric.",
+      "description": "Along with cotton, we use a range of materials to manufacture products suited to different customer requirements and applications.",
+      "materialsHeading": "Materials We Work With",
+      "materialsList": ["Cotton", "Polyester", "Linen", "Acrylic", "Silk"],
+      "fabricTypesHeading": "Fabric Types",
+      "fabricTypes": ["Voile", "Organdy", "Denim", "Terry", "Leno", "Crepe"],
+      "finishingHeading": "Finishing Options",
+      "finishingOptions": [
+        "Lace Attachment",
+        "Beads Attachment",
+        "Fringe Attachment",
+        "Other Regular Finishes"
+      ],
+      "imageAlt": "Textile materials and fabric finishes",
+      "captionLabel": "TEXTILE POSSIBILITIES",
+      "caption": "Designed Around Your Needs."
+    },
+    "quality": {
+      "label": "OUR QUALITY COMMITMENT",
+      "heading": "Quality Is Our Promise.",
+      "paragraph1": "Customer satisfaction has always been the motto behind our success. We follow stringent quality control methods at every stage of production, right from yarn procurement to final packing.",
+      "paragraph2": "During the dyeing stage, we test yarn for different kinds of colour fastness according to customer requirements. We also conduct testing through SGS. Manual and machine-based tests help ensure that every product meets the required quality standards.",
+      "points": [
+        "Stringent quality control at every production stage",
+        "Raw material and yarn procurement inspection",
+        "Colour fastness testing based on customer requirements",
+        "SGS testing and verification",
+        "Manual and machine-based quality testing",
+        "Final product inspection before packing and shipment"
+      ],
+      "imageAlt": "SBT TEX textile quality inspection",
+      "overlayLabel": "QUALITY AT EVERY STAGE",
+      "overlayTitle": "From Yarn to Shipment."
+    },
+    "contact": {
+      "label": "LET'S WORK TOGETHER",
+      "heading": "Looking for Quality Home Furnishing Textiles?",
+      "description": "Get in touch with SBT TEX for your textile requirements. We look forward to serving you with quality products, competitive pricing and dependable delivery.",
+      "button": "Contact Our Team"
+    }
+  },
+
+  "certifications": {
+    "intro": {
+      "eyebrow": "OUR STANDARDS & COMMITMENT",
+      "headingLine1": "Certifications &",
+      "headingLine2": "Compliance",
+      "description": "We are committed to maintaining high standards across quality, sustainability, product safety, and ethical manufacturing. Our certifications reflect our focus on responsible textile production and customer confidence."
+    },
+    "items": {
+      "iso": {
+        "title": "ISO 9001 – Quality Management",
+        "description": "Ensures consistent product quality through well-defined quality management systems.",
+        "imageAlt": "ISO 9001 certification logo"
+      },
+      "gots": {
+        "title": "GOTS – Global Organic Textile Standard",
+        "description": "Certifies organic fibers and environmentally responsible manufacturing processes.",
+        "imageAlt": "GOTS certification logo"
+      },
+      "oeko": {
+        "title": "OEKO-TEX® Standard 100",
+        "description": "Guarantees textiles are tested for harmful substances and are safe for human use.",
+        "imageAlt": "OEKO-TEX Standard 100 certification logo"
+      },
+      "sedex": {
+        "title": "SEDEX / SMETA",
+        "description": "Demonstrates ethical business practices, labor standards, and worker safety.",
+        "imageAlt": "SEDEX certification logo"
+      },
+      "bci": {
+        "title": "BCI – Better Cotton Initiative",
+        "description": "Promotes sustainable cotton production and responsible sourcing.",
+        "imageAlt": "Better Cotton Initiative logo"
+      },
+      "wrap": {
+        "title": "WRAP Certification",
+        "description": "Ensures lawful, humane, and ethical manufacturing practices.",
+        "imageAlt": "WRAP certification logo"
+      }
+    },
+    "footer": {
+      "description": "Building trust through quality, responsible practices, and continuous commitment to our customers."
+    }
+  },
+
+  "contact": {
+    "hero": {
+      "eyebrow": "GET IN TOUCH WITH SBT TEX",
+      "heading": "Let's Start a",
+      "highlight": "Conversation.",
+      "description": "Looking for a reliable home textile manufacturing partner? Tell us about your requirements. Our team is ready to assist you with products, custom orders and business enquiries."
+    },
+    "information": {
+      "label": "CONTACT INFORMATION",
+      "heading": "We're here to help you.",
+      "description": "Connect with our team for product information, manufacturing enquiries and business opportunities."
+    },
+    "details": {
+      "locationTitle": "Our Location",
+      "address": "SBT Tex, Kamarajapuram North, ThiruNagar 3rd Cross, Sengunthapuram PO, Karur, Tamil Nadu - 639002, India.",
+      "phoneTitle": "Phone Number",
+      "emailTitle": "Email Address",
+      "hoursTitle": "Working Hours",
+      "days": "Monday – Saturday",
+      "hours": "9:00 AM – 6:00 PM",
+      "closed": "Sunday – Closed",
+      "whatsapp": "Chat With Us"
+    },
+    "form": {
+      "label": "SEND AN ENQUIRY",
+      "heading": "Tell us what you need.",
+      "description": "Fill out the form below and our team will get back to you as soon as possible.",
+      "nameLabel": "Your Name *",
+      "namePlaceholder": "Enter your name",
+      "emailLabel": "Email Address *",
+      "emailPlaceholder": "Enter your email",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "What is your enquiry about?",
+      "messageLabel": "Your Message *",
+      "messagePlaceholder": "Tell us about your requirements...",
+      "submit": "Send Your Message",
+      "note": "We appreciate your interest in SBT TEX.",
+      "success": "Thank you! Your message has been received."
+    },
+    "map": {
+      "label": "FIND OUR LOCATION",
+      "heading": "Visit SBT TEX",
+      "description": "We welcome business enquiries and opportunities from across the globe.",
+      "title": "SBT TEX Location - Karur"
+    }
+  },
+
+  "infrastructure": {
+    "intro": {
+      "eyebrow": "OUR MANUFACTURING STRENGTH",
+      "headingLine1": "Crafted with Care.",
+      "headingLine2": "Made with Purpose.",
+      "description": "Located in Karur, Tamil Nadu, SBT TEX EXPORTS brings together essential textile processes, skilled workmanship and modern manufacturing practices to create quality home textile products for international markets.",
+      "explore": "Explore our capabilities",
+      "sideDescription": "From fabric preparation to finished collections, every process contributes to the quality of the final product.",
+      "manufacturing": "TEXTILE MANUFACTURING",
+      "location": "KARUR, INDIA"
+    },
+    "process": {
+      "eyebrow": "WHAT WE DO",
+      "headingLine1": "Our Production",
+      "headingLine2": "Processes",
+      "description": "A connected approach to textile manufacturing, where each stage plays an important role in delivering dependable quality.",
+      "quality": "Quality in every stage",
+      "items": {
+        "dyeing": {
+          "title": "Dyeing",
+          "subtitle": "Colour That Lasts",
+          "tag": "Colour Excellence",
+          "description": "Our dyeing process brings fabrics to life with rich, consistent colours. We focus on colour accuracy, fabric quality and reliable finishing to meet the diverse requirements of our customers.",
+          "imageAlt": "Dyeing facility at SBT TEX"
+        },
+        "stitching": {
+          "title": "Stitching",
+          "subtitle": "Precision in Every Stitch",
+          "tag": "Expert Craftsmanship",
+          "description": "Our stitching facilities combine skilled workmanship with modern production techniques. From individual components to finished home textile products, every detail is handled with care and precision.",
+          "imageAlt": "Stitching facility at SBT TEX"
+        },
+        "weaving": {
+          "title": "Weaving",
+          "subtitle": "The Foundation of Quality",
+          "tag": "Advanced Manufacturing",
+          "description": "Our weaving capabilities transform quality yarns into versatile fabrics. With a focus on consistency, texture and durability, we create textile foundations for a wide range of home furnishing applications.",
+          "imageAlt": "Weaving facility at SBT TEX"
+        },
+        "printing": {
+          "title": "Printing",
+          "subtitle": "Creativity Meets Technology",
+          "tag": "Design & Innovation",
+          "description": "Our printing processes bring patterns, colours and creative designs to fabric surfaces. We focus on print clarity, consistency and attractive finishes for contemporary home furnishing collections.",
+          "imageAlt": "Printing facility at SBT TEX"
+        }
+      }
+    },
+    "showroom": {
+      "kicker": "THE SBT TEX COLLECTION",
+      "visualHeading": "Made to Inspire.",
+      "visualDescription": "Home Textiles & Furnishing Collections",
+      "eyebrow": "OUR COLLECTIONS",
+      "headingLine1": "Discover Our",
+      "headingLine2": "Showroom",
+      "description": "Explore our range of home furnishing textiles, thoughtfully developed with attention to colour, texture, design and functionality. Our collections reflect our commitment to quality and contemporary home textile solutions.",
+      "button": "Explore Products"
+    }
+  },
+
+  "joinUs": {
+    "eyebrow": "CAREER OPPORTUNITIES",
+    "title": "Join Our Textile Team",
+    "intro": "Build your future with SBT TEX, where creativity, craftsmanship, and innovation come together to create quality textile products.",
+    "description1": "At SBT TEX, we take pride in manufacturing and exporting quality home furnishing textiles through innovation, precision, and skilled craftsmanship. Our success is driven by dedicated professionals who share our commitment to quality and customer satisfaction.",
+    "description2": "We welcome talented individuals interested in opportunities across production, quality control, design, merchandising, operations, and management. Whether you are an experienced professional or a motivated newcomer, we encourage you to explore a career with us.",
+    "contact": {
+      "title": "Interested in joining us?",
+      "description": "Send your resume and a brief introduction to our team.",
+      "email": "info@sbttex.com",
+      "emailSubject": "Career Opportunity - SBT TEX"
+    }
+  },
+
+  "allProducts": {
+    "collection": "COLLECTION",
+    "explore": "Explore",
+    "exploreCollection": "Explore Collection",
+    "discoverMore": "Discover More",
+    "categories": {
+      "livingHall": {
+        "title": "Living Hall",
+        "subtitle": "Comfort Meets Character",
+        "description": "A living hall is not just a room, it's the heartbeat of the home."
+      },
+      "kitchenLinen": {
+        "title": "Kitchen Linen",
+        "subtitle": "Made for Everyday Moments",
+        "description": "Seasoned with love, served with style."
+      },
+      "bedLinen": {
+        "title": "Bed Linen",
+        "subtitle": "Rest in Everyday Luxury",
+        "description": "Luxury is not a place, it's the linen you sleep in."
+      },
+      "bathLinen": {
+        "title": "Bath Linen",
+        "subtitle": "A Softer Kind of Comfort",
+        "description": "Softness that begins where the shower ends."
+      }
+    },
+    "products": {
+      "sofaCloth": "Sofa Cloth",
+      "chairCloth": "Chair Cloth",
+      "doorMats": "Door Mats",
+      "curtains": "Curtains",
+      "kitchenTowels": "Kitchen Towels",
+      "tableCloth": "Table Cloth",
+      "napkins": "Napkins",
+      "dishTowels": "Dish Towels",
+      "bedSheets": "Bed Sheets",
+      "pillowCovers": "Pillow Covers",
+      "duvets": "Duvets",
+      "blankets": "Blankets",
+      "bathTowels": "Bath Towels",
+      "bathMats": "Bath Mats",
+      "bathRobes": "Bath Robes",
+      "beachTowels": "Beach Towels"
+    }
+  },
+
+  "search": {
+    "dialogLabel": "Search products",
+    "close": "Close search",
+    "heading": "Discover Products",
+    "description": "Find your favourite home furnishing textiles",
+    "placeholder": "Search products...",
+    "clear": "Clear search",
+    "resultsHeading": "Search Results",
+    "found": "found",
+    "noResults": "No products found",
+    "noResultsHint": "Try searching with another keyword.",
+    "popularSearches": "Popular searches",
+    "exploreProducts": "Explore products",
+    "products": [
+      "Sofa Cloth",
+      "Chair Cloth",
+      "Door Mat",
+      "Curtains",
+      "Cushion Covers",
+      "Table Cloth",
+      "Carpet & Rug",
+      "Living Linen",
+      "Kitchen Towel",
+      "Napkin",
+      "Dish Towel",
+      "Aprons",
+      "Oven Mitt",
+      "Kitchen Rugs & Mats",
+      "Bed Sheets",
+      "Pillow Covers",
+      "Duvets",
+      "Blankets",
+      "Mosquito Nets",
+      "Bath Towel",
+      "Bath Mats",
+      "Bath Robes",
+      "Shower Curtains",
+      "Beach Towel",
+      "Beach Bed"
+    ],
+    "popular": ["Curtains", "Bed Sheets", "Sofa Cloth", "Bath Towel"]
+  },
+
+  "sofa": {
+    "title": "Sofa Cloth",
+    "description": "Premium upholstery fabrics crafted for comfort, durability, and style.",
+    "viewImage": "View Sofa Cloth image {{number}}",
+    "imageAlt": "Sofa Cloth {{number}}",
+    "modalTitle": "Sofa Cloth image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Sofa Cloth preview {{number}}"
+  },
+
+  "chair": {
+    "title": "Chair Cloth",
+    "description": "High-quality chair fabrics designed for durability, comfort, and elegant interiors.",
+    "viewImage": "View Chair Cloth image {{number}}",
+    "imageAlt": "Chair Cloth {{number}}",
+    "modalTitle": "Chair Cloth image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Chair Cloth preview {{number}}"
+  },
+
+  "doorMat": {
+    "title": "Door Mats",
+    "description": "Durable and stylish door mats designed to keep your home clean and welcoming.",
+    "viewImage": "View Door Mat image {{number}}",
+    "imageAlt": "Door Mat {{number}}",
+    "modalTitle": "Door Mat image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Door Mat preview {{number}}"
+  },
+
+  "curtains": {
+    "title": "Curtains",
+    "description": "Durable and stylish curtains designed to keep your home comfortable and elegant.",
+    "viewImage": "View Curtains image {{number}}",
+    "imageAlt": "Curtains {{number}}",
+    "modalTitle": "Curtains image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Curtains preview {{number}}"
+  },
+
+  "cushionCover": {
+    "title": "Cushion Covers",
+    "description": "Durable and stylish cushion covers designed to keep your home clean and welcoming.",
+    "viewImage": "View Cushion Cover image {{number}}",
+    "imageAlt": "Cushion Cover {{number}}",
+    "modalTitle": "Cushion Cover image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Cushion Cover preview {{number}}"
+  },
+
+  "carpet": {
+    "title": "Carpet & Rug",
+    "description": "Durable and stylish carpets and rugs designed to keep your home clean and welcoming.",
+    "viewImage": "View Carpet & Rug image {{number}}",
+    "imageAlt": "Carpet & Rug {{number}}",
+    "modalTitle": "Carpet & Rug image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Carpet & Rug preview {{number}}"
+  },
+
+  "kitchenTowels": {
+    "title": "Kitchen Towels",
+    "description": "Highly absorbent and durable kitchen towels designed for everyday cooking, cleaning, and drying needs.",
+    "viewImage": "View Kitchen Towel image {{number}}",
+    "imageAlt": "Kitchen Towel {{number}}",
+    "modalTitle": "Kitchen Towel image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Kitchen Towel preview {{number}}"
+  },
+
+  "tableCloth": {
+    "title": "Table Cloth",
+    "description": "Durable and stylish table cloths designed to keep your home clean and welcoming.",
+    "viewImage": "View Table Cloth image {{number}}",
+    "imageAlt": "Table Cloth {{number}}",
+    "modalTitle": "Table Cloth image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Table Cloth preview {{number}}"
+  },
+
+  "napkin": {
+    "title": "Napkins",
+    "description": "Soft and absorbent napkins perfect for everyday dining and serving.",
+    "viewImage": "View Napkin image {{number}}",
+    "imageAlt": "Napkin {{number}}",
+    "modalTitle": "Napkin image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Napkin preview {{number}}"
+  },
+
+  "dishTowel": {
+    "title": "Dish Towels",
+    "description": "Highly absorbent and durable dish towels designed for everyday cooking, cleaning, and drying needs.",
+    "viewImage": "View Dish Towel image {{number}}",
+    "imageAlt": "Dish Towel {{number}}",
+    "modalTitle": "Dish Towel image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Dish Towel preview {{number}}"
+  },
+
+  "aprons": {
+    "title": "Aprons",
+    "description": "Stylish and functional aprons designed for everyday kitchen use.",
+    "viewImage": "View Apron image {{number}}",
+    "imageAlt": "Apron {{number}}",
+    "modalTitle": "Apron image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Apron preview {{number}}"
+  },
+
+  "ovenMitt": {
+    "title": "Oven Mitts",
+    "description": "Heat-resistant oven mitts designed for safe and comfortable cooking.",
+    "viewImage": "View Oven Mitt image {{number}}",
+    "imageAlt": "Oven Mitt {{number}}",
+    "modalTitle": "Oven Mitt image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Oven Mitt preview {{number}}"
+  },
+  "potHolder": {
+    "title": "Pot Holders",
+    "description": "Durable pot holders that provide excellent grip and heat protection.",
+    "viewImage": "View Pot Holder image {{number}}",
+    "imageAlt": "Pot Holder {{number}}",
+    "modalTitle": "Pot Holder image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Pot Holder preview {{number}}"
+  },
+
+  "kitchenRug": {
+    "title": "Kitchen Rugs & Mats",
+    "description": "Stylish and functional kitchen rugs and mats designed for everyday kitchen use.",
+    "viewImage": "View Kitchen Rug image {{number}}",
+    "imageAlt": "Kitchen Rug {{number}}",
+    "modalTitle": "Kitchen Rug image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Kitchen Rug preview {{number}}"
+  },
+
+  "bedSheet": {
+    "title": "Bed Sheets",
+    "description": "Premium quality bed sheets crafted for softness, breathability, and long-lasting comfort for a perfect night's sleep.",
+    "viewImage": "View Bed Sheet image {{number}}",
+    "imageAlt": "Bed Sheet {{number}}",
+    "modalTitle": "Bed Sheet image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Bed Sheet preview {{number}}"
+  },
+
+  "pillowCovers": {
+    "title": "Pillow Covers",
+    "description": "Soft, breathable pillow covers designed to add comfort and elegance to your bedroom décor.",
+    "viewImage": "View Pillow Cover image {{number}}",
+    "imageAlt": "Pillow Cover {{number}}",
+    "modalTitle": "Pillow Cover image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Pillow Cover preview {{number}}"
+  },
+
+  "duvets": {
+    "title": "Duvets",
+    "description": "Soft, breathable duvets designed to add comfort and elegance to your bedroom décor.",
+    "viewImage": "View Duvet image {{number}}",
+    "imageAlt": "Duvet {{number}}",
+    "modalTitle": "Duvet image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Duvet preview {{number}}"
+  },
+
+  "blankets": {
+    "title": "Blankets",
+    "description": "Soft, breathable blankets designed to add comfort and elegance to your bedroom décor.",
+    "viewImage": "View Blanket image {{number}}",
+    "imageAlt": "Blanket {{number}}",
+    "modalTitle": "Blanket image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Blanket preview {{number}}"
+  },
+
+  "mosquitoNets": {
+    "title": "Mosquito Nets",
+    "description": "Soft, breathable mosquito nets designed to add comfort and elegance to your bedroom décor.",
+    "viewImage": "View Mosquito Net image {{number}}",
+    "imageAlt": "Mosquito Net {{number}}",
+    "modalTitle": "Mosquito Net image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Mosquito Net preview {{number}}"
+  },
+
+  "bathTowel": {
+    "title": "Bath Towels",
+    "description": "Premium quality bath towels crafted for softness, breathability, and long-lasting comfort for a refreshing bathing experience.",
+    "viewImage": "View Bath Towel image {{number}}",
+    "imageAlt": "Bath Towel {{number}}",
+    "modalTitle": "Bath Towel image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Bath Towel preview {{number}}"
+  },
+
+  "bathMats": {
+    "title": "Bath Mats",
+    "description": "Premium quality bath mats crafted for softness, durability, and style in your bathroom.",
+    "viewImage": "View Bath Mat image {{number}}",
+    "imageAlt": "Bath Mat {{number}}",
+    "modalTitle": "Bath Mat image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Bath Mat preview {{number}}"
+  },
+
+  "bathRobes": {
+    "title": "Bath Robes",
+    "description": "Experience luxury and comfort with our premium bath robes, designed for ultimate coziness after your bath or shower.",
+    "viewImage": "View Bath Robe image {{number}}",
+    "imageAlt": "Bath Robe {{number}}",
+    "modalTitle": "Bath Robe image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Bath Robe preview {{number}}"
+  },
+
+  "showerCurtains": {
+    "title": "Shower Curtains",
+    "description": "Explore our collection of stylish and waterproof shower curtains to enhance your bathroom decor while keeping water at bay.",
+    "viewImage": "View Shower Curtain image {{number}}",
+    "imageAlt": "Shower Curtain {{number}}",
+    "modalTitle": "Shower Curtain image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Shower Curtain preview {{number}}"
+  },
+
+  "beachTowel": {
+    "title": "Beach Towels",
+    "description": "Discover our premium beach towels, perfect for relaxing by the sea or enjoying a day at the pool.",
+    "viewImage": "View Beach Towel image {{number}}",
+    "imageAlt": "Beach Towel {{number}}",
+    "modalTitle": "Beach Towel image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Beach Towel preview {{number}}"
+  },
+
+  "beachBed": {
+    "title": "Beach Beds",
+    "description": "Discover our premium beach beds, perfect for relaxing by the sea or enjoying a day at the pool.",
+    "viewImage": "View Beach Bed image {{number}}",
+    "imageAlt": "Beach Bed {{number}}",
+    "modalTitle": "Beach Bed image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Beach Bed preview {{number}}"
+  },
+
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "introduction": {
+      "before": "At",
+      "after": ", we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you interact with our website or place orders."
+    },
+    "information": {
+      "heading": "1. Information We Collect",
+      "items": [
+        "Personal information such as name, email address, phone number, and company details.",
+        "Order information, including product details, quantities, and delivery addresses.",
+        "Payment information, processed securely through trusted payment gateways.",
+        "Website usage data such as pages visited, time spent, and IP address for analytics purposes."
+      ]
+    },
+    "usage": {
+      "heading": "2. How We Use Your Information",
+      "items": [
+        "To process and fulfill orders, including shipping and invoicing.",
+        "To respond to inquiries, requests, and customer support issues.",
+        "To improve our website, products, and services.",
+        "To send promotional information or newsletters (only if you opt in).",
+        "To comply with legal obligations and prevent fraudulent activities."
+      ]
+    },
+    "sharing": {
+      "heading": "3. Data Sharing and Disclosure",
+      "items": [
+        "Trusted service providers, such as shipping and payment partners, solely for order fulfillment.",
+        "Legal authorities if required by law or to protect our legal rights."
+      ]
+    },
+    "security": {
+      "heading": "4. Data Security",
+      "description": "We implement appropriate security measures to protect your personal and payment information from unauthorized access, loss, or misuse."
+    },
+    "cookies": {
+      "heading": "5. Cookies and Tracking",
+      "description": "Our website may use cookies to enhance your browsing experience, remember preferences, and collect analytics data. You can manage or disable cookies through your browser settings."
+    },
+    "rights": {
+      "heading": "6. Your Rights",
+      "description": "You have the right to access, update, or request deletion of your personal information. You can also unsubscribe from marketing communications at any time."
+    },
+    "changes": {
+      "heading": "7. Changes to This Privacy Policy",
+      "description": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
+    },
+    "contact": {
+      "heading": "8. Contact Us",
+      "description": "If you have questions about this Privacy Policy or your personal data, please contact us at:",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Address"
+    }
+  },
+
+  "termsConditions": {
+    "title": "Terms & Conditions",
+    "intro": {
+      "before": "Welcome to",
+      "after": ", a professional textile manufacturing and export company. By accessing or using our website and services, you agree to the following terms and conditions."
+    },
+    "sections": [
+      {
+        "heading": "1. Business Scope",
+        "description": "SBT TEX specializes in manufacturing and exporting coordinated lines of soft furnishings, floor coverings, and other home furnishing textiles for domestic and international markets."
+      },
+      {
+        "heading": "2. Product Quality",
+        "description": "We aim to maintain high product quality through appropriate quality checks. Minor variations in color, texture, or weave may occur due to raw materials, screen settings, or manufacturing processes and are considered normal in the textile industry."
+      },
+      {
+        "heading": "3. Orders & Payments",
+        "description": "Orders are confirmed only after the product specifications, quantities, pricing, delivery timelines, and payment terms have been mutually agreed upon. Delays in payment or confirmation may affect production and shipment schedules."
+      },
+      {
+        "heading": "4. Intellectual Property",
+        "description": "All website content, including text, images, logos, designs, fabric patterns, and branding, is protected by applicable intellectual property laws. No material may be copied, reproduced, or used without prior written permission from the rightful owner."
+      },
+      {
+        "heading": "5. Shipping & Delivery",
+        "description": "Delivery timelines provided are estimates and may vary due to logistics, customs clearance, transportation delays, or unforeseen circumstances. We will make reasonable efforts to communicate any significant delays."
+      },
+      {
+        "heading": "6. Limitation of Liability",
+        "description": "To the extent permitted by applicable law, SBT TEX shall not be liable for indirect, incidental, or consequential losses arising from the use of our website, products, or services."
+      },
+      {
+        "heading": "7. Changes to Terms",
+        "description": "We reserve the right to update or modify these terms and conditions from time to time. Updated terms will be published on this page. Continued use of our website or services after such changes indicates acceptance of the revised terms."
+      }
+    ]
+  },
+
+  "shippingReturn": {
+    "title": "Shipping & Return Policy",
+    "intro": {
+      "before": "At",
+      "after": ", we are committed to providing high-quality textile products and exceptional service. Please review our ordering, shipping, cancellation, and return policies below."
+    },
+    "contactLink": "Contact Us",
+    "sections": [
+      {
+        "key": "ordering",
+        "heading": "How to Order a Product",
+        "items": [
+          {
+            "label": "Browse Products",
+            "description": "Visit our Products section and explore our range of premium home textiles."
+          },
+          {
+            "label": "Select an Item",
+            "description": "Contact us about a product to discuss details such as size, material, quantity, and pricing."
+          },
+          {
+            "label": "Place an Order",
+            "description": "Confirm your preferred products and specifications with our sales team."
+          },
+          {
+            "label": "Review Order",
+            "description": "Review the selected items, quantities, pricing, and delivery details before confirming."
+          },
+          {
+            "label": "Payment",
+            "description": "Complete payment according to the mutually agreed payment terms."
+          },
+          {
+            "label": "Order Confirmation",
+            "description": "Our team will confirm your order and communicate the next steps."
+          }
+        ]
+      },
+      {
+        "key": "shipping",
+        "heading": "Shipping Policy",
+        "items": [
+          {
+            "label": "Processing Time",
+            "description": "Order processing time depends on product specifications, order quantity, and production requirements. Our team will communicate the expected timeline."
+          },
+          {
+            "label": "Shipping Methods",
+            "description": "Shipping arrangements are made according to the order size, destination, and agreed delivery terms."
+          },
+          {
+            "label": "Delivery Time",
+            "description": "Delivery timelines are estimates and depend on production schedules, transportation, and destination."
+          },
+          {
+            "label": "International Shipping",
+            "description": "International shipping can be arranged depending on the destination and mutually agreed shipping terms. Charges and delivery timelines may vary."
+          }
+        ]
+      },
+      {
+        "key": "cancellation",
+        "heading": "How to Cancel an Order",
+        "items": [
+          {
+            "label": "Before Production or Shipment",
+            "description": "Cancellation requests should be submitted as early as possible. Approval depends on the current production and order status."
+          },
+          {
+            "label": "Cancellation Request",
+            "description": "Contact our customer support team with your order number and cancellation request."
+          },
+          {
+            "label": "After Shipment",
+            "description": "Orders that have already been shipped may not be eligible for cancellation and will be handled according to the applicable return policy."
+          },
+          {
+            "label": "Refunds",
+            "description": "Approved refunds will be processed according to the agreed payment terms and applicable refund procedures."
+          }
+        ]
+      },
+      {
+        "key": "returns",
+        "heading": "Return Policy",
+        "items": [
+          {
+            "label": "Return Request",
+            "description": "Contact our team with your order number and the reason for requesting a return."
+          },
+          {
+            "label": "Return Process",
+            "description": "Our team will review your request and provide return instructions where applicable."
+          },
+          {
+            "label": "Item Condition",
+            "description": "Returned products should be unused and in their original condition and packaging, unless the return is due to a defect or an incorrect item."
+          },
+          {
+            "label": "Refunds",
+            "description": "Eligible refunds will be processed after the returned products have been inspected and the return has been approved."
+          },
+          {
+            "label": "Exchanges",
+            "description": "Exchange requests are subject to product availability and approval by our team."
+          },
+          {
+            "label": "Custom Orders",
+            "description": "Custom-made or specially produced items may not be eligible for return unless they are defective or do not match the agreed specifications."
+          }
+        ]
+      },
+      {
+        "key": "contact",
+        "heading": "Contact Us",
+        "description": "For questions regarding orders, shipping, cancellations, or returns, please contact our customer support team. We will be happy to assist you."
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+.sidebar-section {
+  position: fixed;
+  top: 100px; /* HEADER HEIGHT */
+  left: 0;
+  width: 260px;
+  height: calc(100vh - 80px);
+  background: linear-gradient(180deg, #dfc88b30, #b08238);
+  color: #21458c;
+  padding: 30px 25px;
+  overflow-y: auto;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.15);
+  z-index: 9; /* below header */
+}
+
+.sidebar-section h3 {
+ font-size: 1.5rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 12px;
+}
+
+.sidebar-section ul {
+ list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-section li {
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.sidebar-section li:hover {
+  background: #2563eb;
+  transform: translateX(6px);
+}

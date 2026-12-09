@@ -1,0 +1,28 @@
+.scroll-to-top {
+  position: fixed;
+  /* top: 68%; */
+  bottom: 100px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  background-color: #0848ea;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 999;
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+  background-color: #5f89f2;
+}

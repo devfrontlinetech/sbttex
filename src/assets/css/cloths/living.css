@@ -1,0 +1,188 @@
+/* ================= Layout ================= */
+.living-hall {
+  display: flex;
+  background: #f8f9fb;
+  min-height: 100vh;
+}
+
+.living-hall-sidebar li:hover {
+  background: #2563eb;
+  color: aliceblue;
+  transform: translateX(6px);
+}
+
+/* ================= Content ================= */
+.living-hall-content {
+  padding: 50px 60px;
+  width: 100%;
+}
+
+/* ================= Section ================= */
+.living-section {
+  margin-bottom: 80px;
+}
+
+.living-section h4 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.section-category {
+  color: #6b7280;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+/* ================= Grid ================= */
+.living-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* ================= Card ================= */
+.living-product-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.living-product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.living-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= Hover Product Overlay ================= */
+
+.product-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(122, 74, 31, 0.85),
+    rgba(122, 74, 31, 0.15),
+    rgba(122, 74, 31, 0)
+  );
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 18px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none; /* keeps click working */
+}
+
+/* Show overlay on hover */
+.living-product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+/* Product Name Badge */
+.product-title {
+  background: rgba(255, 102, 0, 0.95);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 20px;
+  letter-spacing: 0.4px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+
+/* IMAGE MODAL */
+.image-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-image {
+  max-width: 85%;
+  max-height: 85%;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  font-size: 40px;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* NAV BUTTONS */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 60px;
+  color: #fff;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.nav-btn.prev {
+  left: 30px;
+}
+
+.nav-btn.next {
+  right: 30px;
+}
+
+/* CARD HOVER */
+.living-product-card {
+  cursor: pointer;
+}
+
+.living-product-card img {
+  transition: transform 0.3s ease;
+}
+
+.living-product-card:hover img {
+  transform: scale(1.05);
+}
+
+
+
+
+/* ================= Responsive ================= */
+@media (max-width: 900px) {
+  .living-hall-content {
+    margin-left: 220px;
+    padding: 40px 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .living-hall {
+    flex-direction: column;
+  }
+
+  .living-hall-content {
+    margin-left: 0;
+    height: auto;
+    overflow: visible;
+  }
+}

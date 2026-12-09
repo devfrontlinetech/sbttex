@@ -1,0 +1,420 @@
+.bath-area-page {
+  width: 100%;
+  padding: 85px 6%;
+  background: #f8f8f5;
+  color: #173b32;
+  overflow: hidden;
+}
+
+.bath-area-container {
+  width: 100%;
+  max-width: 1550px;
+  margin: 80px auto 0;
+}
+
+.bath-area-title {
+  position: relative;
+  display: inline-block;
+  margin: 0 0 18px;
+  padding-bottom: 15px;
+  color: #173b32;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.bath-area-title::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 3px;
+  margin: 16px auto 0;
+  background: #a1844c;
+  border-radius: 10px;
+}
+
+.bath-area-desc {
+  max-width: 650px;
+  margin: 0 0 42px;
+  color: #77776f;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+.bath-area-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.bath-area-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 4.7;
+  overflow: hidden;
+  isolation: isolate;
+  background: #e9e6df;
+  border-radius: 3px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(23, 59, 50, 0.06);
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.bath-area-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition:
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 0.5s ease;
+}
+
+/* =========================================
+   HOVER OVERLAY
+========================================= */
+
+.bath-area-page .bath-area-card .product-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 28px 18px;
+  background: linear-gradient(
+    to top,
+    rgba(16, 43, 36, 0.85) 0%,
+    rgba(16, 43, 36, 0.35) 45%,
+    rgba(16, 43, 36, 0.02) 100%
+  );
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s ease;
+}
+
+.bath-area-page .bath-area-card .product-title {
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-align: center;
+  transform: translateY(18px);
+  transition: transform 0.4s ease;
+}
+
+/* Desktop hover */
+
+@media (hover: hover) and (pointer: fine) {
+  .bath-area-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(23, 59, 50, 0.16);
+  }
+
+  .bath-area-card:hover img {
+    transform: scale(1.09);
+  }
+
+  .bath-area-card:hover .product-overlay {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .bath-area-card:hover .product-title {
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   IMAGE MODAL
+========================================= */
+
+.image-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  background: rgba(10, 18, 15, 0.94);
+  backdrop-filter: blur(8px);
+  animation: bathModalFade 0.3s ease;
+}
+
+.modal-image {
+  display: block;
+  max-width: 85%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+  animation: bathImageZoom 0.35s ease;
+}
+
+.close-btn {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  color: #fff;
+  font-size: 35px;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 50%;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #c5a66a;
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(90deg);
+}
+
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  color: #173b32;
+  font-size: 35px;
+  line-height: 1;
+  border: none;
+  border-radius: 50%;
+  background: #fff8f0;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.nav-btn:hover {
+  color: #fff;
+  background: #a1844c;
+}
+
+.nav-btn.prev {
+  left: 35px;
+}
+
+.nav-btn.next {
+  right: 35px;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes bathModalFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bathImageZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1199px) {
+  .bath-area-page {
+    padding: 75px 5%;
+  }
+
+  .bath-area-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .bath-area-page {
+    padding: 65px 4%;
+  }
+
+  .bath-area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .bath-area-desc {
+    margin-bottom: 40px;
+  }
+
+  .bath-area-page .bath-area-card .product-overlay {
+    opacity: 1;
+    visibility: visible;
+    background: linear-gradient(
+      to top,
+      rgba(16, 43, 36, 0.78),
+      rgba(16, 43, 36, 0.02) 65%
+    );
+  }
+
+  .bath-area-page .bath-area-card .product-title {
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .bath-area-page {
+    padding: 50px 5%;
+  }
+
+  .bath-area-title {
+    font-size: 32px;
+  }
+
+  .bath-area-desc {
+    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .bath-area-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .bath-area-card {
+    aspect-ratio: 3 / 3.8;
+    border-radius: 9px;
+  }
+
+  .bath-area-page .bath-area-card .product-overlay {
+    padding: 15px 8px;
+  }
+
+  .bath-area-page .bath-area-card .product-title {
+    font-size: 17px;
+  }
+
+  .image-modal {
+    padding: 20px;
+  }
+
+  .modal-image {
+    max-width: 100%;
+    max-height: 75vh;
+  }
+
+  .close-btn {
+    top: 12px;
+    right: 12px;
+  }
+
+  .nav-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 28px;
+  }
+
+  .nav-btn.prev {
+    left: 10px;
+  }
+
+  .nav-btn.next {
+    right: 10px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 300px) {
+  .bath-area-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+body[data-theme="dark"] .bath-area-page {
+  background: #151d19;
+  color: #f5f1e9;
+}
+
+body[data-theme="dark"] .bath-area-title {
+  color: #f5f1e9;
+}
+
+body[data-theme="dark"] .bath-area-desc {
+  color: #b9b9af;
+}
+
+body[data-theme="dark"] .bath-area-card {
+  background: #25332c;
+}
+
+body[data-theme="dark"] .image-modal {
+  background: rgba(2, 10, 7, 0.97);
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .bath-area-card,
+  .bath-area-card img,
+  .product-overlay,
+  .product-title,
+  .nav-btn,
+  .close-btn {
+    transition: none;
+  }
+
+  .image-modal,
+  .modal-image {
+    animation: none;
+  }
+}

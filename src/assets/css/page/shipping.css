@@ -1,0 +1,215 @@
+/* ---------- Main Container ---------- */
+.shipping-container {
+  padding: 80px 10%;
+  background: #fffefe;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  line-height: 1.7;
+  margin-top: 50px;
+}
+
+/* ---------- Page Title ---------- */
+.shipping-container h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 32px;
+  letter-spacing: 0.4px;
+}
+
+/* ---------- Intro Text ---------- */
+.intro {
+  max-width: 820px;
+  margin: 0 auto 80px;
+  text-align: center;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #4b5563;
+}
+
+/* ---------- Sections ---------- */
+.shipping-container section {
+  position: relative;
+  margin-bottom: 72px;
+  padding-left: 40px;
+  border-left: 4px solid #c8a95f;
+}
+
+/* Subtle divider spacing harmony */
+.shipping-container section::after {
+  content: "";
+  position: absolute;
+  bottom: -36px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    rgba(200, 169, 95, 0.25),
+    transparent
+  );
+}
+
+/* Remove divider on last */
+.shipping-container section:last-child::after {
+  display: none;
+}
+
+/* ---------- Section Titles ---------- */
+.shipping-container h2 {
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: #1f2937;
+  margin-bottom: 22px;
+}
+
+/* ---------- Lists ---------- */
+.shipping-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* ---------- List Items ---------- */
+.shipping-container li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #374151;
+}
+
+/* Elegant bullet */
+.shipping-container li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #c8a95f;
+}
+
+/* ---------- Paragraph ---------- */
+.shipping-container p {
+  max-width: 780px;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #374151;
+}
+
+/* ---------- Strong text refinement ---------- */
+.shipping-container strong {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* ---------- Last Section ---------- */
+.shipping-container section:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .shipping-container {
+    /* margin: 120px 20px 90px; */
+    padding: 48px 48px;
+  }
+
+  .shipping-container h1 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .shipping-container {
+    padding: 36px 24px;
+    border-radius: 20px;
+  }
+
+  .shipping-container h1 {
+    font-size: 2rem;
+  }
+
+  .shipping-container h2 {
+    font-size: 1.35rem;
+  }
+
+  .intro {
+    font-size: 1.05rem;
+  }
+}
+
+/* ---------- Motion Safety ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* =============================== */
+/* DARK MODE – SHIPPING POLICY */
+/* =============================== */
+
+body[data-theme="dark"] .shipping-container {
+  background: #0b1232;
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.7),
+    0 60px 120px rgba(0, 0, 0, 0.6);
+}
+
+/* Page Title */
+body[data-theme="dark"] .shipping-container h1 {
+  color: #f8fafc;
+}
+
+/* Intro */
+body[data-theme="dark"] .intro {
+  color: #9ca3af;
+}
+
+/* Sections */
+body[data-theme="dark"] .shipping-container section {
+  border-left: 4px solid #facc15;
+}
+
+body[data-theme="dark"] .shipping-container section::after {
+  background: linear-gradient(
+    to right,
+    rgba(250, 204, 21, 0.35),
+    transparent
+  );
+}
+
+/* Section Titles */
+body[data-theme="dark"] .shipping-container h2 {
+  color: #facc15;
+}
+
+/* Paragraphs */
+body[data-theme="dark"] .shipping-container p {
+  color: #d1d5db;
+}
+
+/* Lists */
+body[data-theme="dark"] .shipping-container li {
+  color: #e5e7eb;
+}
+
+/* Elegant bullet */
+body[data-theme="dark"] .shipping-container li::before {
+  background-color: #facc15;
+}
+
+/* Strong text */
+body[data-theme="dark"] .shipping-container strong {
+  color: #f8fafc;
+}
+
+body[data-theme="dark"] .contact-link {
+  color: #d0ac1a;
+}

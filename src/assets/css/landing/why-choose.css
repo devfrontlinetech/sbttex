@@ -1,0 +1,521 @@
+.why-section {
+  position: relative;
+  width: 100%;
+  padding: 110px 8%;
+  overflow: hidden;
+  isolation: isolate;
+  background: #f8f8f5 url("../../img/landing/why-bg.jpg") center/cover no-repeat;
+  box-sizing: border-box;
+}
+
+.why-section *,
+.why-section *::before,
+.why-section *::after {
+  box-sizing: border-box;
+}
+
+.why-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(248, 248, 245, 0.88);
+  transition: background 0.4s ease;
+}
+
+.why-container {
+  position: relative;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* IMAGE */
+
+.why-image-wrap {
+  position: relative;
+  padding: 0 25px 35px 0;
+  opacity: 0;
+  transform: translateX(-55px);
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+
+.why-image {
+  position: relative;
+  width: 100%;
+  height: 530px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #e6e4dc;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.13);
+}
+
+.why-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffffff33;
+  pointer-events: none;
+}
+
+.why-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s ease;
+}
+
+.why-image:hover img {
+  transform: scale(1.06);
+}
+
+.why-image-wrap::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 65%;
+  height: 65%;
+  border-right: 2px solid #a1844c;
+  border-bottom: 2px solid #a1844c;
+  pointer-events: none;
+}
+
+.why-image-label {
+  position: absolute;
+  right: 0;
+  bottom: 65px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px 24px;
+  background: #173b32;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.why-label-icon {
+  color: #d3b477;
+  font-size: 27px;
+}
+
+.why-image-label div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.why-image-label strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.why-image-label div span {
+  color: #d5ddd8;
+  font-size: 11px;
+}
+
+/* CONTENT */
+
+.why-content {
+  opacity: 0;
+  transform: translateX(55px);
+  transition:
+    opacity 0.9s ease 0.15s,
+    transform 0.9s ease 0.15s;
+}
+
+.why-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a1844c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.why-eyebrow-line {
+  display: inline-block;
+  width: 35px;
+  height: 1px;
+  background: #a1844c;
+}
+
+.why-title {
+  margin: 22px 0 18px;
+  color: #173b32;
+  font-size: clamp(38px, 4.5vw, 58px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.why-title span {
+  color: #a1844c;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.why-desc {
+  max-width: 520px;
+  margin: 0 0 30px;
+  color: #666d68;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* FEATURE LIST */
+
+.why-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.why-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 16px;
+  border: 1px solid rgba(23, 59, 50, 0.09);
+  background: rgba(255, 255, 255, 0.55);
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.why-visible .why-feature {
+  animation: whyFeatureIn 0.6s ease forwards;
+  animation-delay: calc(0.35s + var(--feature-index) * 0.12s);
+}
+
+.why-feature:hover {
+  transform: translateX(7px);
+  border-color: rgba(161, 132, 76, 0.5);
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(23, 59, 50, 0.07);
+}
+
+.why-check {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #173b32;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.why-feature p {
+  margin: 2px 0 0;
+  color: #343c37;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* BOTTOM LINE */
+
+.why-bottom-line {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.why-bottom-line span {
+  width: 35px;
+  height: 1px;
+  background: #a1844c;
+}
+
+.why-bottom-line p {
+  margin: 0;
+  color: #8a806e;
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: 0.3px;
+}
+
+/* SCROLL ANIMATION */
+
+.why-visible .why-image-wrap,
+.why-visible .why-content {
+  opacity: 1;
+  transform: translate(0);
+}
+
+@keyframes whyFeatureIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LARGE SCREENS */
+
+@media (min-width: 1400px) {
+  .why-section {
+    padding: 130px 10%;
+  }
+
+  .why-container {
+    gap: 100px;
+  }
+
+  .why-image {
+    height: 590px;
+  }
+}
+
+/* LAPTOP */
+
+@media (max-width: 1100px) {
+  .why-section {
+    padding: 90px 6%;
+  }
+
+  .why-container {
+    gap: 45px;
+  }
+
+  .why-image {
+    height: 460px;
+  }
+
+  .why-title {
+    font-size: 43px;
+  }
+
+  .why-feature {
+    padding: 12px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .why-section {
+    padding: 80px 7%;
+  }
+
+  .why-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .why-image-wrap {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding-right: 20px;
+  }
+
+  .why-image {
+    height: 430px;
+  }
+
+  .why-content {
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .why-title {
+    font-size: 46px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 65px 5%;
+    background-attachment: scroll;
+  }
+
+  .why-container {
+    gap: 38px;
+  }
+
+  .why-image-wrap {
+    padding: 0 15px 25px 0;
+  }
+
+  .why-image {
+    height: 310px;
+    border-radius: 3px;
+  }
+
+  .why-image-label {
+    right: 0;
+    bottom: 45px;
+    gap: 9px;
+    padding: 13px 15px;
+  }
+
+  .why-label-icon {
+    font-size: 22px;
+  }
+
+  .why-image-label strong {
+    font-size: 11px;
+  }
+
+  .why-image-label div span {
+    font-size: 9px;
+  }
+
+  .why-title {
+    margin-top: 17px;
+    font-size: 38px;
+    letter-spacing: -1.5px;
+  }
+
+  .why-desc {
+    margin-bottom: 23px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .why-list {
+    gap: 10px;
+  }
+
+  .why-feature {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  .why-feature p {
+    font-size: 12px;
+  }
+
+  .why-check {
+    width: 22px;
+    height: 22px;
+    font-size: 11px;
+  }
+
+  .why-bottom-line {
+    margin-top: 23px;
+  }
+
+  .why-bottom-line p {
+    font-size: 10px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .why-image {
+    height: 260px;
+  }
+
+  .why-title {
+    font-size: 33px;
+  }
+
+  .why-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .why-feature p {
+    font-size: 11px;
+  }
+}
+
+/* DARK THEME */
+
+body[data-theme="dark"] .why-section::before {
+  background: rgba(9, 20, 17, 0.91);
+}
+
+body[data-theme="dark"] .why-title {
+  color: #f1f5f2;
+}
+
+body[data-theme="dark"] .why-title span,
+body[data-theme="dark"] .why-eyebrow {
+  color: #c5a66a;
+}
+
+body[data-theme="dark"] .why-eyebrow-line {
+  background: #c5a66a;
+}
+
+body[data-theme="dark"] .why-desc {
+  color: #b7c1bb;
+}
+
+body[data-theme="dark"] .why-feature {
+  border-color: rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+body[data-theme="dark"] .why-feature:hover {
+  border-color: rgba(197, 166, 106, 0.45);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+body[data-theme="dark"] .why-feature p {
+  color: #e0e7e2;
+}
+
+body[data-theme="dark"] .why-check {
+  background: #c5a66a;
+  color: #101c19;
+}
+
+body[data-theme="dark"] .why-bottom-line p {
+  color: #b5a98f;
+}
+
+body[data-theme="dark"] .why-image-label {
+  background: #c5a66a;
+  color: #101c19;
+}
+
+body[data-theme="dark"] .why-image-label div span {
+  color: #26352d;
+}
+
+body[data-theme="dark"] .why-label-icon {
+  color: #173b32;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .why-section *,
+  .why-section *::before,
+  .why-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .why-image-wrap,
+  .why-content,
+  .why-feature {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

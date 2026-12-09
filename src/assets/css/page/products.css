@@ -1,0 +1,413 @@
+
+/* =========================================
+   PRODUCTS PAGE - PREMIUM MODERN DESIGN
+========================================= */
+
+.products-page {
+  --product-primary: #173b32;
+  --product-accent: #a1844c;
+  --product-background: #f8f8f5;
+  --product-surface: #ffffff;
+  --product-text: #26332e;
+  --product-muted: #737b76;
+
+  min-height: 100vh;
+  width: 100%;
+  background: var(--product-background);
+  color: var(--product-text);
+  overflow-x: clip;
+}
+
+/* =========================================
+   MAIN PRODUCT SECTION
+========================================= */
+
+.product-category-section {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 125px 6% 90px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.product-category-section h2 {
+  color: var(--product-primary);
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  margin: 0 0 35px;
+}
+
+/* =========================================
+   CATEGORY NAVIGATION
+========================================= */
+
+.category-menu-wrapper {
+  width: 100%;
+  background: transparent;
+  padding: 15px 0 25px;
+  border-bottom: 1px solid rgba(23, 59, 50, 0.10);
+}
+
+.product-category-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  width: 100%;
+  margin: 25px 0 40px;
+  padding: 15px 0;
+
+  background: transparent;
+  z-index: 900;
+}
+
+/* Category buttons */
+
+.category-btn {
+  position: relative;
+  padding: 12px 23px;
+
+  border: 1px solid rgba(23, 59, 50, 0.18);
+  border-radius: 50px;
+
+  background: #ffffff;
+  color: var(--product-primary);
+
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+
+  cursor: pointer;
+  white-space: nowrap;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.category-btn:hover {
+  background: var(--product-primary);
+  color: #ffffff;
+  border-color: var(--product-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(23, 59, 50, 0.14);
+}
+
+.category-btn.active {
+  background: var(--product-primary);
+  color: #ffffff;
+  border-color: var(--product-primary);
+  box-shadow: 0 5px 15px rgba(23, 59, 50, 0.16);
+}
+
+/* =========================================
+   CATEGORY DROPDOWN
+========================================= */
+
+.category-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-arrow {
+  display: inline-block;
+  margin-left: 7px;
+  font-size: 11px;
+  transition: transform 0.3s ease;
+}
+
+.category-dropdown-wrapper:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.category-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+
+  min-width: 190px;
+  padding: 8px 0;
+
+  background: #ffffff;
+  border: 1px solid rgba(23, 59, 50, 0.08);
+  border-radius: 12px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+
+  z-index: 1000;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+
+  transition: all 0.25s ease;
+}
+
+.category-dropdown-wrapper:hover .category-dropdown,
+.category-dropdown-wrapper:focus-within .category-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.category-dropdown li {
+  padding: 12px 18px;
+  list-style: none;
+
+  color: var(--product-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.category-dropdown li:hover {
+  background: #f5f5ef;
+  color: var(--product-accent);
+  padding-left: 23px;
+}
+
+/* =========================================
+   STICKY CATEGORY MENU
+========================================= */
+
+.sticky-menu {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  padding: 12px 20px;
+
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(23, 59, 50, 0.08);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+
+  z-index: 999;
+}
+
+/* =========================================
+   CATEGORY CONTENT
+========================================= */
+
+.category-content {
+  width: 100%;
+  margin-top: 45px;
+  text-align: left;
+}
+
+.category-content p {
+  color: var(--product-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+body[data-theme="dark"] .products-page {
+  --product-primary: #e4c58d;
+  --product-accent: #d5b477;
+  --product-background: #171d1b;
+  --product-surface: #222b27;
+  --product-text: #f0eee8;
+  --product-muted: #c2c5be;
+
+  background: var(--product-background);
+  color: var(--product-text);
+}
+
+body[data-theme="dark"] .product-category-section h2 {
+  color: #e4c58d;
+}
+
+body[data-theme="dark"] .category-menu-wrapper {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+body[data-theme="dark"] .product-category-menu {
+  background: transparent;
+}
+
+body[data-theme="dark"] .category-btn {
+  background: #222b27;
+  border-color: rgba(228, 197, 141, 0.35);
+  color: #e4c58d;
+}
+
+body[data-theme="dark"] .category-btn:hover,
+body[data-theme="dark"] .category-btn.active {
+  background: #e4c58d;
+  border-color: #e4c58d;
+  color: #17201c;
+}
+
+body[data-theme="dark"] .category-dropdown {
+  background: #222b27;
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+body[data-theme="dark"] .category-dropdown li {
+  color: #f0eee8;
+}
+
+body[data-theme="dark"] .category-dropdown li:hover {
+  background: #303c35;
+  color: #e4c58d;
+}
+
+body[data-theme="dark"] .sticky-menu {
+  background: rgba(29, 38, 33, 0.94);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+body[data-theme="dark"] .category-content p {
+  color: #c2c5be;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* Large screens */
+
+@media (min-width: 1500px) {
+  .product-category-section {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+}
+
+/* Laptop */
+
+@media (max-width: 1200px) {
+  .product-category-section {
+    padding: 115px 5% 75px;
+  }
+
+  .product-category-menu {
+    gap: 10px;
+  }
+
+  .category-btn {
+    padding: 11px 19px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+  .product-category-section {
+    padding: 105px 4% 65px;
+  }
+
+  .product-category-menu {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 12px 3px 18px;
+    gap: 12px;
+
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .product-category-menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .category-btn {
+    flex-shrink: 0;
+  }
+
+  .category-content {
+    margin-top: 30px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .product-category-section {
+    padding: 95px 4% 50px;
+  }
+
+  .product-category-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 22px;
+  }
+
+  .product-category-menu {
+    margin: 18px 0 28px;
+    gap: 9px;
+  }
+
+  .category-btn {
+    padding: 10px 17px;
+    font-size: 0.84rem;
+  }
+
+  .category-dropdown {
+    min-width: 150px;
+  }
+
+  .category-content {
+    margin-top: 22px;
+  }
+
+  .category-content p {
+    font-size: 0.94rem;
+  }
+}
+
+/* Small phones */
+
+@media (max-width: 400px) {
+  .product-category-section {
+    padding-left: 3.5%;
+    padding-right: 3.5%;
+  }
+
+  .product-category-section h2 {
+    font-size: 1.55rem;
+  }
+
+  .category-btn {
+    padding: 9px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .products-page *,
+  .products-page *::before,
+  .products-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

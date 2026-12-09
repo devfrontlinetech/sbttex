@@ -1,0 +1,137 @@
+/* Base Page */
+.privacy-policy-page {
+  padding: 80px 10%;
+  background: #fffefe;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.7;
+  margin-top: 50px;
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #b05c2b;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+  animation: fadeInDown 1s ease forwards;
+}
+
+/* Sections */
+.privacy-section {
+  margin-bottom: 50px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.privacy-section.animate-section {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Headings */
+.privacy-section h2 {
+  font-size: 1.8rem;
+  color: #b05c2b;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.privacy-section h2::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #b05c2b;
+  margin-top: 5px;
+  border-radius: 2px;
+}
+
+/* Lists */
+.privacy-section ul {
+  list-style: disc inside;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.privacy-section ul li {
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+.privacy-section p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .privacy-policy-page {
+    padding: 60px 8%;
+  }
+  .page-title {
+    font-size: 2.4rem;
+  }
+  .privacy-section h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy-policy-page {
+    padding: 40px 5%;
+  }
+  .page-title {
+    font-size: 2rem;
+  }
+  .privacy-section h2 {
+    font-size: 1.4rem;
+  }
+}
+
+
+/* =============================== */
+/* DARK MODE – PRIVACY POLICY */
+/* =============================== */
+
+body[data-theme="dark"] .privacy-policy-page {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* Page Title */
+body[data-theme="dark"] .page-title {
+  color: #facc15;
+}
+
+/* Sections */
+body[data-theme="dark"] .privacy-section {
+  color: #e5e7eb;
+}
+
+/* Headings */
+body[data-theme="dark"] .privacy-section h2 {
+  color: #facc15;
+}
+
+body[data-theme="dark"] .privacy-section h2::after {
+  background: #facc15;
+}
+
+/* Paragraphs */
+body[data-theme="dark"] .privacy-section p {
+  color: #9ca3af;
+}
+
+/* Lists */
+body[data-theme="dark"] .privacy-section ul li {
+  color: #d1d5db;
+}

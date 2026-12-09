@@ -1,0 +1,245 @@
+.space-top {
+  padding: 80px 10%;
+  background: #fff6e3;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  line-height: 1.7;
+  margin-top: 100px;
+}
+
+.track-order-page {
+  max-width: 800px;
+  margin:  auto;
+  /* margin-top: 200px; */
+  padding: 30px;
+  background: #fff9f5;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.track-order-page h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #7a4a1f;
+}
+
+.track-order-page p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Tabs */
+.tracker-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.tracker-tabs button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  background: #ff6600;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.tracker-tabs button.active,
+.tracker-tabs button:hover {
+  background: #9c3e00;
+}
+
+/* Form */
+.tracker-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.tracker-form input {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  min-width: 250px;
+}
+
+.tracker-form button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  background: #7a4a1f;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.tracker-form button:hover {
+  background: #5c3716;
+}
+
+/* Result */
+.tracker-result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+  background: #ffe6d6;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.tracker-result {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+  background: #ffe6d6;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.tracker-result p {
+  margin: 8px 0;
+}
+
+/* =============================== */
+/* RESPONSIVE – TRACK ORDER */
+/* =============================== */
+
+@media (max-width: 1024px) {
+  .track-order-page {
+    margin: 160px 20px 80px;
+    padding: 28px;
+  }
+
+  .track-order-page h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .track-order-page {
+    margin-top: 140px;
+    padding: 24px;
+  }
+
+  .tracker-tabs {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .tracker-tabs button {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  .tracker-form {
+    gap: 12px;
+  }
+
+  .tracker-form input {
+    min-width: 100%;
+  }
+
+  .tracker-form button {
+    width: 100%;
+  }
+
+  .tracker-result {
+    font-size: 16px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .track-order-page {
+    margin-top: 120px;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .track-order-page h1 {
+    font-size: 24px;
+  }
+
+  .track-order-page p {
+    font-size: 14px;
+  }
+
+  .tracker-tabs button {
+    width: 100%;
+  }
+}
+
+/* =============================== */
+/* DARK MODE – TRACK ORDER */
+/* =============================== */
+
+body[data-theme="dark"] .space-top{
+  background: #020617;
+}
+
+body[data-theme="dark"] .track-order-page {
+  background: #33394f;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.7);
+}
+
+/* Title */
+body[data-theme="dark"] .track-order-page h1 {
+  color: #facc15;
+}
+
+/* Intro text */
+body[data-theme="dark"] .track-order-page p {
+  color: #9ca3af;
+}
+
+/* Tabs */
+body[data-theme="dark"] .tracker-tabs button {
+  background: #facc15;
+  color: #020617;
+}
+
+body[data-theme="dark"] .tracker-tabs button.active,
+body[data-theme="dark"] .tracker-tabs button:hover {
+  background: #eab308;
+}
+
+/* Form */
+body[data-theme="dark"] .tracker-form input {
+  background: #020617;
+  border: 1px solid #374151;
+  color: #f8fafc;
+}
+
+body[data-theme="dark"] .tracker-form input::placeholder {
+  color: #9ca3af;
+}
+
+body[data-theme="dark"] .tracker-form button {
+  background: #facc15;
+  color: #020617;
+}
+
+body[data-theme="dark"] .tracker-form button:hover {
+  background: #eab308;
+}
+
+/* Result */
+body[data-theme="dark"] .tracker-result {
+  background: rgba(250, 204, 21, 0.12);
+  color: #f8fafc;
+}
+
+body[data-theme="dark"] .tracker-result p {
+  color: #e5e7eb;
+}
