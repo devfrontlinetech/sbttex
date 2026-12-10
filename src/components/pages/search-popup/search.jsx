@@ -188,7 +188,7 @@ const SearchDropdown = ({ onClose }) => {
       <div
         className="search-box animate"
         role="dialog"
-        aria-modal="true" 
+        aria-modal="true"
         aria-label={t("search.dialogLabel")}
         aria-describedby="search-description"
       >
