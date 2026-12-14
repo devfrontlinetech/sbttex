@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from "react";
+import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import "../../../assets/css/cloths/gallery.css";
 
 /* ================= Bath Linen Images ================= */
@@ -49,8 +50,7 @@ import beach2 from "../../../assets/img/bath/beach-towel-2.jpg";
 import beach3 from "../../../assets/img/bath/beach-towel-3.jpg";
 import beach4 from "../../../assets/img/bath/beach-towel-4.jpg";
 
-/*  Beach Beds */
-
+/* Beach Beds */
 import beachbed1 from "../../../assets/img/bath/beach-bed-1.jpg";
 import beachbed2 from "../../../assets/img/bath/beach-bed-2.jpg";
 import beachbed3 from "../../../assets/img/bath/beach-bed-3.jpg";
@@ -125,6 +125,7 @@ const BathLinen = () => {
   };
 
   const closeModal = () => setIsOpen(false);
+
   const nextImage = useCallback(() => {
     setCurrentIndex((prev) => (prev + 1) % currentImages.length);
   }, [currentImages]);
@@ -177,18 +178,21 @@ const BathLinen = () => {
       {isOpen && (
         <div className="image-modal">
           <span className="close-btn" onClick={closeModal}>
-            ×
+            <FaTimes />
           </span>
+
           <button className="nav-btn prev" onClick={prevImage}>
-            ‹
+            <FaChevronLeft />
           </button>
+
           <img
             src={currentImages[currentIndex]}
             className="modal-image"
             alt="Preview"
           />
+
           <button className="nav-btn next" onClick={nextImage}>
-            ›
+            <FaChevronRight />
           </button>
         </div>
       )}

@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from "react";
+import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import "../../../assets/css/cloths/gallery.css";
 
 /* ================= Kitchen Images ================= */
@@ -163,7 +164,7 @@ const KitchenLinen = () => {
       <div className="gallery-content">
         {kitchenLinenData.map((section, index) => (
           <div key={index} className="gallery-section">
-            <h4>{section.title}</h4> 
+            <h4>{section.title}</h4>
             <p className="section-category">{section.category}</p>
 
             <div className="gallery-grid">
@@ -187,10 +188,10 @@ const KitchenLinen = () => {
       {isOpen && (
         <div className="image-modal">
           <span className="close-btn" onClick={closeModal}>
-            ×
+             <FaTimes />
           </span>
           <button className="nav-btn prev" onClick={prevImage}>
-            ‹
+            <FaChevronLeft />
           </button>
           <img
             src={currentImages[currentIndex]}
@@ -198,7 +199,7 @@ const KitchenLinen = () => {
             alt="Preview"
           />
           <button className="nav-btn next" onClick={nextImage}>
-            ›
+            <FaChevronRight />
           </button>
         </div>
       )}

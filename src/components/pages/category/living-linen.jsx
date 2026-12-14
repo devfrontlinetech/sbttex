@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from "react";
+import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 import "../../../assets/css/cloths/gallery.css";
 
@@ -170,19 +171,18 @@ const LivingHall = () => {
     );
   }, [currentImages]);
 
-useEffect(() => {
-  if (!isOpen) return;
+  useEffect(() => {
+    if (!isOpen) return;
 
-  const handleKey = (e) => {
-    if (e.key === "Escape") closeModal();
-    if (e.key === "ArrowRight") nextImage();
-    if (e.key === "ArrowLeft") prevImage();
-  };
+    const handleKey = (e) => {
+      if (e.key === "Escape") closeModal();
+      if (e.key === "ArrowRight") nextImage();
+      if (e.key === "ArrowLeft") prevImage();
+    };
 
-  window.addEventListener("keydown", handleKey);
-  return () => window.removeEventListener("keydown", handleKey);
-}, [isOpen, nextImage, prevImage]);
-
+    window.addEventListener("keydown", handleKey);
+    return () => window.removeEventListener("keydown", handleKey);
+  }, [isOpen, nextImage, prevImage]);
 
   return (
     <section className="gallery-page">
@@ -214,11 +214,11 @@ useEffect(() => {
       {isOpen && (
         <div className="image-modal">
           <span className="close-btn" onClick={closeModal}>
-            ×
+            <FaTimes />
           </span>
 
           <button className="nav-btn prev" onClick={prevImage}>
-            ‹
+            <FaChevronLeft />
           </button>
 
           <img
@@ -228,7 +228,7 @@ useEffect(() => {
           />
 
           <button className="nav-btn next" onClick={nextImage}>
-            ›
+            <FaChevronRight />
           </button>
         </div>
       )}

@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback } from "react";
+import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import "../../../assets/css/cloths/gallery.css";
 
 /* ================= Bed Linen Images ================= */
@@ -113,6 +114,7 @@ const BedLinen = () => {
   };
 
   const closeModal = () => setIsOpen(false);
+
   const nextImage = useCallback(() => {
     setCurrentIndex((prev) => (prev + 1) % currentImages.length);
   }, [currentImages]);
@@ -165,18 +167,21 @@ const BedLinen = () => {
       {isOpen && (
         <div className="image-modal">
           <span className="close-btn" onClick={closeModal}>
-            ×
+            <FaTimes />
           </span>
+
           <button className="nav-btn prev" onClick={prevImage}>
-            ‹
+            <FaChevronLeft />
           </button>
+
           <img
             src={currentImages[currentIndex]}
             className="modal-image"
             alt="Preview"
           />
+
           <button className="nav-btn next" onClick={nextImage}>
-            ›
+            <FaChevronRight />
           </button>
         </div>
       )}
