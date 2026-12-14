@@ -188,7 +188,7 @@ const KitchenLinen = () => {
       {isOpen && (
         <div className="image-modal">
           <span className="close-btn" onClick={closeModal}>
-             <FaTimes />
+            <FaTimes />
           </span>
           <button className="nav-btn prev" onClick={prevImage}>
             <FaChevronLeft />
