@@ -79,7 +79,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className="hero-bottom-info"> 
+          <div className="hero-bottom-info">
             <span>{t("hero.bottomInfo")}</span>
 
             <span>
