@@ -1,7 +1,7 @@
-
 import "../../../assets/css/page/all-product.css";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { FaArrowRight, FaExternalLinkAlt } from "react-icons/fa";
 
 /* ================= BED LINEN IMAGES ================= */
 import bed1 from "../../../assets/img/bed/bed-sheet-1.jpg";
@@ -75,16 +75,12 @@ const allProductsData = [
 const AllProducts = () => {
   const { t } = useTranslation();
 
-  const tr = (key, fallback) =>
-    t(key, { defaultValue: fallback });
+  const tr = (key, fallback) => t(key, { defaultValue: fallback });
 
   return (
     <div className="all-products-page">
       {allProductsData.map((group) => (
-        <section
-          key={group.number}
-          className="all-products-main-section"
-        >
+        <section key={group.number} className="all-products-main-section">
           {/* CATEGORY HEADING */}
           <div className="all-products-heading">
             <span className="all-products-number">
@@ -92,24 +88,15 @@ const AllProducts = () => {
             </span>
 
             <h2 className="all-products-main-title">
-              {tr(
-                `allProducts.categories.${group.key}.title`,
-                group.key
-              )}
+              {tr(`allProducts.categories.${group.key}.title`, group.key)}
             </h2>
 
             <span className="all-products-subtitle">
-              {tr(
-                `allProducts.categories.${group.key}.subtitle`,
-                ""
-              )}
+              {tr(`allProducts.categories.${group.key}.subtitle`, "")}
             </span>
 
             <p className="section-category">
-              {tr(
-                `allProducts.categories.${group.key}.description`,
-                ""
-              )}
+              {tr(`allProducts.categories.${group.key}.description`, "")}
             </p>
           </div>
 
@@ -119,7 +106,7 @@ const AllProducts = () => {
               {group.items.map((item, idx) => {
                 const productName = tr(
                   `allProducts.products.${item.key}`,
-                  item.key
+                  item.key,
                 );
 
                 return (
@@ -129,15 +116,11 @@ const AllProducts = () => {
                     className="all-products-card"
                     aria-label={`${tr(
                       "allProducts.explore",
-                      "Explore"
+                      "Explore",
                     )} ${productName}`}
                   >
                     <div className="all-products-image-wrap">
-                      <img
-                        src={item.img}
-                        alt={productName}
-                        loading="lazy"
-                      />
+                      <img src={item.img} alt={productName} loading="lazy" />
 
                       <span className="product-card-number">
                         {String(idx + 1).padStart(2, "0")}
@@ -147,9 +130,9 @@ const AllProducts = () => {
                         <span className="view-btn">
                           {tr(
                             "allProducts.exploreCollection",
-                            "Explore Collection"
+                            "Explore Collection",
                           )}
-                          <span className="view-arrow">↗</span>
+                          <FaExternalLinkAlt className="view-arrow" />
                         </span>
                       </div>
                     </div>
@@ -158,11 +141,8 @@ const AllProducts = () => {
                       <h3>{productName}</h3>
 
                       <span className="product-card-link">
-                        {tr(
-                          "allProducts.discoverMore",
-                          "Discover More"
-                        )}
-                        <span>→</span>
+                        {tr("allProducts.discoverMore", "Discover More")}
+                        <FaArrowRight />
                       </span>
                     </div>
                   </Link>
