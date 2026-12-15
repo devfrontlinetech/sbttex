@@ -168,7 +168,6 @@ const KitchenLinen = () => {
             <p className="section-category">{section.category}</p>
 
             <div className="gallery-grid">
-              
               {section.images.map((img, i) => (
                 <div
                   className="gallery-card"
@@ -177,7 +176,7 @@ const KitchenLinen = () => {
                 >
                   <img src={img} alt={`${section.title} ${i + 1}`} />
                   <div className="product-overlay">
-                    <span className="product-title">{section.title}</span>    
+                    <span className="product-title">{section.title}</span>
                   </div>
                 </div>
               ))}
