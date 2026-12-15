@@ -168,6 +168,7 @@ const KitchenLinen = () => {
             <p className="section-category">{section.category}</p>
 
             <div className="gallery-grid">
+              
               {section.images.map((img, i) => (
                 <div
                   className="gallery-card"
