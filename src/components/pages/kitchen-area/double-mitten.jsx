@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
@@ -7,7 +7,8 @@ import Footer from "../../layouts/footer/footer.jsx";
 
 import "../../../assets/css/menu-pages/kitchen-area.css";
 
-/* Double Mittens */
+/* ================= Double Mittens Images ================= */
+
 import doubleMitt1 from "../../../assets/img/kitchen/double-mitt-01.jpg";
 import doubleMitt2 from "../../../assets/img/kitchen/double-mitt-02.jpg";
 import doubleMitt3 from "../../../assets/img/kitchen/double-mitt-03.jpg";
@@ -26,23 +27,39 @@ const doubleMittenImages = [
   doubleMitt7,
 ];
 
+/* ================= Double Mitten Component ================= */
+
 const DoubleMitten = () => {
   const { t } = useTranslation();
 
   const [isOpen, setIsOpen] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  /* Modal Controls */
+  const modalRef = useRef(null);
+  const closeButtonRef = useRef(null);
+  const previousFocusRef = useRef(null);
+
+  /* ================= Open Modal ================= */
+
   const openModal = (index) => {
+    previousFocusRef.current = document.activeElement;
     setCurrentIndex(index);
     setIsOpen(true);
   };
 
-  const closeModal = () => setIsOpen(false);
+  /* ================= Close Modal ================= */
+
+  const closeModal = useCallback(() => {
+    setIsOpen(false);
+  }, []);
+
+  /* ================= Next Image ================= */
 
   const nextImage = useCallback(() => {
     setCurrentIndex((prev) => (prev + 1) % doubleMittenImages.length);
   }, []);
+
+  /* ================= Previous Image ================= */
 
   const prevImage = useCallback(() => {
     setCurrentIndex((prev) =>
@@ -50,28 +67,84 @@ const DoubleMitten = () => {
     );
   }, []);
 
-  /* Keyboard Navigation */
+  /* ================= Modal Effects ================= */
+
   useEffect(() => {
     if (!isOpen) return;
 
-    const handleKey = (e) => {
-      if (e.key === "Escape") closeModal();
-      if (e.key === "ArrowRight") nextImage();
-      if (e.key === "ArrowLeft") prevImage();
+    const previousOverflow = document.body.style.overflow;
+
+    document.body.style.overflow = "hidden";
+
+    const focusFrame = requestAnimationFrame(() => {
+      closeButtonRef.current?.focus();
+    });
+
+    /* Keyboard Navigation */
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeModal();
+      }
+
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        nextImage();
+      }
+
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        prevImage();
+      }
+
+      /* Keep keyboard focus inside modal */
+
+      if (event.key === "Tab" && modalRef.current) {
+        const focusableElements = modalRef.current.querySelectorAll(
+          'button:not([disabled]), [tabindex="0"]',
+        );
+
+        const firstElement = focusableElements[0];
+        const lastElement = focusableElements[focusableElements.length - 1];
+
+        if (!firstElement || !lastElement) return;
+
+        if (event.shiftKey && document.activeElement === firstElement) {
+          event.preventDefault();
+          lastElement.focus();
+        } else if (!event.shiftKey && document.activeElement === lastElement) {
+          event.preventDefault();
+          firstElement.focus();
+        }
+      }
     };
 
-    window.addEventListener("keydown", handleKey);
+    window.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      window.removeEventListener("keydown", handleKey);
+      cancelAnimationFrame(focusFrame);
+
+      document.body.style.overflow = previousOverflow;
+
+      window.removeEventListener("keydown", handleKeyDown);
+
+      /* Restore previous focus */
+
+      if (previousFocusRef.current?.isConnected) {
+        previousFocusRef.current.focus();
+      }
     };
-  }, [isOpen, nextImage, prevImage]);
+  }, [isOpen, closeModal, nextImage, prevImage]);
+
+  /* ================= Render ================= */
 
   return (
     <>
       <Header />
 
-      {/* Double Mitten Page */}
+      {/* ================= Double Mitten Gallery ================= */}
+
       <section className="kitchen-area-page">
         <div className="kitchen-area-container">
           <h2 className="kitchen-area-title">{t("doubleMitten.title")}</h2>
@@ -81,14 +154,14 @@ const DoubleMitten = () => {
           <div className="kitchen-area-grid">
             {doubleMittenImages.map((img, index) => (
               <div
-                key={index}
+                key={img}
                 className="kitchen-area-card"
                 role="button"
                 tabIndex={0}
                 onClick={() => openModal(index)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    e.preventDefault();
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
                     openModal(index);
                   }
                 }}
@@ -101,9 +174,11 @@ const DoubleMitten = () => {
                   alt={t("doubleMitten.imageAlt", {
                     number: index + 1,
                   })}
+                  loading="lazy"
                 />
 
                 {/* Hover Overlay */}
+
                 <div className="product-overlay">
                   <span className="product-title">
                     {t("doubleMitten.title")}
@@ -115,35 +190,44 @@ const DoubleMitten = () => {
         </div>
       </section>
 
-      {/* IMAGE MODAL */}
+      {/* ================= Image Preview Modal ================= */}
+
       {isOpen && (
         <div
+          ref={modalRef}
           className="image-modal"
           role="dialog"
           aria-modal="true"
           aria-label={t("doubleMitten.modalTitle")}
           onClick={closeModal}
         >
+          {/* Close Button */}
+
           <button
+            ref={closeButtonRef}
             type="button"
             className="close-btn"
             onClick={closeModal}
             aria-label={t("doubleMitten.close")}
           >
-            <FaTimes />
+            <FaTimes aria-hidden="true" />
           </button>
+
+          {/* Previous Button */}
 
           <button
             type="button"
             className="nav-btn prev"
-            onClick={(e) => {
-              e.stopPropagation();
+            onClick={(event) => {
+              event.stopPropagation();
               prevImage();
             }}
             aria-label={t("doubleMitten.previous")}
           >
-            <FaChevronLeft />
+            <FaChevronLeft aria-hidden="true" />
           </button>
+
+          {/* Preview Image */}
 
           <img
             src={doubleMittenImages[currentIndex]}
@@ -151,19 +235,21 @@ const DoubleMitten = () => {
             alt={t("doubleMitten.previewAlt", {
               number: currentIndex + 1,
             })}
-            onClick={(e) => e.stopPropagation()}
+            onClick={(event) => event.stopPropagation()}
           />
+
+          {/* Next Button */}
 
           <button
             type="button"
             className="nav-btn next"
-            onClick={(e) => {
-              e.stopPropagation();
+            onClick={(event) => {
+              event.stopPropagation();
               nextImage();
             }}
             aria-label={t("doubleMitten.next")}
           >
-            <FaChevronRight />
+            <FaChevronRight aria-hidden="true" />
           </button>
         </div>
       )}
