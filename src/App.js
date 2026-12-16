@@ -18,6 +18,7 @@ import Napkin from "./components/pages/kitchen-area/napkin.jsx";
 import DishTowel from "./components/pages/kitchen-area/dish-towel.jsx";
 import Aprons from "./components/pages/kitchen-area/aprons.jsx";
 import OvenMitt from "./components/pages/kitchen-area/oven-mitt.jsx";
+import DoubleMitten from "./components/pages/kitchen-area/double-mitten.jsx";
 import KitchenRug from "./components/pages/kitchen-area/kitchen-rugs-matts.jsx";
 import BedSheet from "./components/pages/bed-area/bed-sheets.jsx";
 import PillowCovers from "./components/pages/bed-area/pillow-covers.jsx";
@@ -92,6 +93,7 @@ function App() {
         <Route path="/dish-towel" element={<DishTowel />} />
         <Route path="/aprons" element={<Aprons />} />
         <Route path="/oven-mitt" element={<OvenMitt />} />
+        <Route path="/double-mitten" element={<DoubleMitten />} />
         <Route path="/kitchen-rugs-matts" element={<KitchenRug />} />
 
         {/* Bed Linen */}

@@ -50,6 +50,7 @@ const megaMenuItems = [
       { key: "dishTowels", link: "/dish-towel" },
       { key: "aprons", link: "/aprons" },
       { key: "ovenMitts", link: "/oven-mitt" },
+      { key: "doubleMitts", link: "/double-mitten" },
       { key: "kitchenRugs", link: "/kitchen-rugs-matts" },
     ],
   },

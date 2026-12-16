@@ -788,6 +788,19 @@
     "next": "Next image",
     "previewAlt": "Oven Mitt preview {{number}}"
   },
+
+  "doubleMitten": {
+    "title": "Double Mittens",
+    "description": "Premium double oven mittens designed to provide comfortable handling and reliable heat protection while cooking.",
+    "viewImage": "View Double Mitten image {{number}}",
+    "imageAlt": "Double Mitten {{number}}",
+    "modalTitle": "Double Mitten image preview",
+    "close": "Close image preview",
+    "previous": "Previous image",
+    "next": "Next image",
+    "previewAlt": "Double Mitten preview {{number}}"
+  },
+
   "potHolder": {
     "title": "Pot Holders",
     "description": "Durable pot holders that provide excellent grip and heat protection.",
