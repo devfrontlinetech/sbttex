@@ -1,11 +1,6 @@
-
 import { useEffect, useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
-import {
-  FaTimes,
-  FaChevronLeft,
-  FaChevronRight,
-} from "react-icons/fa";
+import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 import Header from "../../layouts/header/header.jsx";
 import Footer from "../../layouts/footer/footer.jsx";
@@ -46,16 +41,12 @@ const DoubleMitten = () => {
   const closeModal = () => setIsOpen(false);
 
   const nextImage = useCallback(() => {
-    setCurrentIndex(
-      (prev) => (prev + 1) % doubleMittenImages.length
-    );
+    setCurrentIndex((prev) => (prev + 1) % doubleMittenImages.length);
   }, []);
 
   const prevImage = useCallback(() => {
     setCurrentIndex((prev) =>
-      prev === 0
-        ? doubleMittenImages.length - 1
-        : prev - 1
+      prev === 0 ? doubleMittenImages.length - 1 : prev - 1,
     );
   }, []);
 
@@ -83,13 +74,9 @@ const DoubleMitten = () => {
       {/* Double Mitten Page */}
       <section className="kitchen-area-page">
         <div className="kitchen-area-container">
-          <h2 className="kitchen-area-title">
-            {t("doubleMitten.title")}
-          </h2>
+          <h2 className="kitchen-area-title">{t("doubleMitten.title")}</h2>
 
-          <p className="kitchen-area-desc">
-            {t("doubleMitten.description")}
-          </p>
+          <p className="kitchen-area-desc">{t("doubleMitten.description")}</p>
 
           <div className="kitchen-area-grid">
             {doubleMittenImages.map((img, index) => (
