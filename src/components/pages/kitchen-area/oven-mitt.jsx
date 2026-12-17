@@ -128,7 +128,7 @@ const OvenMitt = () => {
 
           {/* ================= Pot Holders ================= */}
           <div className="kitchen-area-section">
-            <h2 className="kitchen-area-title">{t("potHolder.title")}</h2>
+            <h2 className="kitchen-area-title">{t("potHolder.title")}</h2> 
 
             <p className="kitchen-area-desc">{t("potHolder.description")}</p>
 
