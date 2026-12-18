@@ -150,7 +150,7 @@ const OvenMitt = () => {
                   })}
                 >
                   <img
-                    src={img}
+                    src={img}       
                     alt={t("potHolder.imageAlt", {
                       number: index + 1,
                     })}
