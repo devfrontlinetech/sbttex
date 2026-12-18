@@ -155,7 +155,7 @@ const DoorMat = () => {
 
           <button
             type="button"
-            className="nav-btn next" 
+            className="nav-btn next"
             onClick={nextImage}
             aria-label={t("doorMat.next")}
           >
