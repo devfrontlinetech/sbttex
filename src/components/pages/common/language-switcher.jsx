@@ -17,7 +17,7 @@ const LanguageSwitcher = () => {
   const changeLang = async (e) => {
     const selectedLang = e.target.value;
 
-    await i18n.changeLanguage(selectedLang); 
+    await i18n.changeLanguage(selectedLang);
 
     localStorage.setItem("selectedLanguage", selectedLang);
   };
