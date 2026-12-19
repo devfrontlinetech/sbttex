@@ -153,7 +153,7 @@ const ProductMegaDrawer = ({ onClose }) => {
                     key={sub.name}
                     to={sub.link}
                     onClick={handleClose}
-                    className="drawer-sub-link" 
+                    className="drawer-sub-link"
                   >
                     {sub.name}
                   </Link>
