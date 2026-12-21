@@ -2,7 +2,6 @@ import { useEffect, useState, useCallback } from "react";
 import { useTranslation } from "react-i18next";
 import { FaTimes, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
-
 import Header from "../../layouts/header/header.jsx";
 import Footer from "../../layouts/footer/footer.jsx";
 
