@@ -84,7 +84,7 @@ const KitchenRug = () => {
                   number: index + 1,
                 })}
               >
-                <img 
+                <img
                   src={img}
                   alt={t("kitchenRug.imageAlt", {
                     number: index + 1,
