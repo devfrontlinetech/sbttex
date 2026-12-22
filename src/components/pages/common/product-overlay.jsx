@@ -17,7 +17,7 @@ const ProductOverlay = ({ product, onWishlist, onCart }) => {
         >
           <FaHeart />
         </button>
- 
+
         <button
           className="icon-btn cart"
           onClick={(e) => {
