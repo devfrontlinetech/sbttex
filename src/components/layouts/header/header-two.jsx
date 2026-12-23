@@ -15,7 +15,7 @@ const navItems = [
 
 const HeaderTwo = () => {
   const [scrolled, setScrolled] = useState(false);
-  const [showSearch, setShowSearch] = useState(false); 
+  const [showSearch, setShowSearch] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
